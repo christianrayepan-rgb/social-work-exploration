@@ -201,18 +201,25 @@
             border-color: var(--bg-dark-violet);
         }
         .hof-badge {
-            width: 75px; height: 75px;
+            width: 95px; height: 95px;
             background: var(--bg-dark-violet);
             color: var(--accent-gold);
             border-radius: 50%;
             display: flex; align-items: center; justify-content: center;
             font-size: 2rem; margin: 0 auto 20px;
-            border: 2px solid var(--accent-gold);
-            transition: transform 0.3s ease, background 0.3s ease;
+            border: 3px solid var(--accent-gold);
+            overflow: hidden;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .hof-badge img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
         }
         .hof-card:hover .hof-badge {
-            transform: rotate(10deg) scale(1.1);
-            background: var(--bg-card-violet);
+            transform: scale(1.08);
+            border-color: var(--bg-dark-violet);
         }
         .hof-name { font-family: var(--font-serif); font-size: 1.2rem; color: var(--bg-dark-violet); font-weight: 700; margin-bottom: 6px; }
         .hof-rank { font-size: 0.85rem; color: var(--accent-gold); font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
@@ -597,37 +604,37 @@
         </div>
         <div class="hof-grid">
             <div class="hof-card" onclick="openHofModal('Julian Mae G. Bico, RSW', 'TOP 7 NATIONAL PLACER (92.00%)', 'Achieved a remarkable 92.00% rating in the PRC Social Worker Licensure Examination. Demonstrates exemplary academic mastery and dedication to public service.')">
-                <div class="hof-badge"><i class="fa-solid fa-trophy"></i></div>
+                <div class="hof-badge"><img src="bico.jpg" alt="Julian Mae G. Bico, RSW"></div>
                 <div class="hof-name">Julian Mae G. Bico, RSW</div>
                 <div class="hof-rank">TOP 7 NATIONAL PLACER (92.00%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
             </div>
             <div class="hof-card" onclick="openHofModal('Jobeth Adara C. Escander, RSW', 'TOP 8 NATIONAL PLACER (91.80%)', 'Earned national distinction with a 91.80% rating, embodying UNO-R principles of community empowerment and professional integrity.')">
-                <div class="hof-badge"><i class="fa-solid fa-trophy"></i></div>
+                <div class="hof-badge"><img src="escander.jpg" alt="Jobeth Adara C. Escander, RSW"></div>
                 <div class="hof-name">Jobeth Adara C. Escander, RSW</div>
                 <div class="hof-rank">TOP 8 NATIONAL PLACER (91.80%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
             </div>
             <div class="hof-card" onclick="openHofModal('Janine N. Padrones, RSW', 'TOP 10 NATIONAL PLACER (89.00%)', 'Secured Top 10 status nationwide with an 89.00% board exam rating. Recognized for excellence in clinical and community casework practice.')">
-                <div class="hof-badge"><i class="fa-solid fa-medal"></i></div>
+                <div class="hof-badge"><img src="padrones.jpg" alt="Janine N. Padrones, RSW"></div>
                 <div class="hof-name">Janine N. Padrones, RSW</div>
                 <div class="hof-rank">TOP 10 NATIONAL PLACER (89.00%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
             </div>
             <div class="hof-card" onclick="openHofModal('Izzy A. Verdeprado, RSW', 'TOP 6 NATIONAL PLACER (86.00%)', 'Ranked 6th across the Philippines with an 86.00% board examination score. A passionate advocate for youth and social justice.')">
-                <div class="hof-badge"><i class="fa-solid fa-award"></i></div>
+                <div class="hof-badge"><img src="verdeprado.jpg" alt="Izzy A. Verdeprado, RSW"></div>
                 <div class="hof-name">Izzy A. Verdeprado, RSW</div>
                 <div class="hof-rank">TOP 6 NATIONAL PLACER (86.00%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
             </div>
             <div class="hof-card" onclick="openHofModal('Kaye Eunice Lamera, RSW', 'TOP 9 NATIONAL PLACER (81.40%)', 'Ranked 9th nationally with an 81.40% board examination performance, showcasing leadership in social research and policy advocacy.')">
-                <div class="hof-badge"><i class="fa-solid fa-award"></i></div>
+                <div class="hof-badge"><img src="lamera.jpg" alt="Kaye Eunice Lamera, RSW"></div>
                 <div class="hof-name">Kaye Eunice Lamera, RSW</div>
                 <div class="hof-rank">TOP 9 NATIONAL PLACER (81.40%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
             </div>
             <div class="hof-card" onclick="openHofModal('Dr. Richelle Verdeprado-Mangga, RSW, MSSW', 'TOP 2 NATIONAL PLACER (86.40%)', 'Achieved Top 2 honors nationwide with an 86.40% rating. Now a distinguished faculty leader, scholar, and social work advocate.')">
-                <div class="hof-badge"><i class="fa-solid fa-crown"></i></div>
+                <div class="hof-badge"><img src="mangga.jpg" alt="Dr. Richelle Verdeprado-Mangga, RSW, MSSW"></div>
                 <div class="hof-name">Dr. Richelle Verdeprado-Mangga, RSW, MSSW</div>
                 <div class="hof-rank">TOP 2 NATIONAL PLACER (86.40%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
