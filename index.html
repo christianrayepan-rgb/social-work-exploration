@@ -69,8 +69,8 @@
             letter-spacing: 1.5px; text-transform: uppercase;
         }
 
-        nav ul { display: flex; list-style: none; gap: 20px; }
-        nav a { color: var(--cream-bg); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s ease; }
+        nav ul { display: flex; list-style: none; gap: 18px; }
+        nav a { color: var(--cream-bg); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s ease; }
         nav a:hover { color: var(--accent-gold); }
 
         .nav-actions { display: flex; align-items: center; gap: 15px; }
@@ -223,6 +223,90 @@
         }
         .hof-name { font-family: var(--font-serif); font-size: 1.2rem; color: var(--bg-dark-violet); font-weight: 700; margin-bottom: 6px; }
         .hof-rank { font-size: 0.85rem; color: var(--accent-gold); font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+
+        /* TESTIMONIES SECTION STYLES */
+        .testimonies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 35px;
+        }
+        .testimony-card {
+            background: #ffffff;
+            border-radius: 25px;
+            padding: 38px 34px;
+            border: 2px solid var(--accent-gold);
+            box-shadow: 0 10px 30px rgba(42, 27, 61, 0.08);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        .testimony-quote-mark {
+            position: absolute;
+            top: 24px;
+            right: 28px;
+            font-size: 2.5rem;
+            color: rgba(212, 175, 55, 0.25);
+        }
+        .testimony-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 20px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid var(--border-dark);
+        }
+        .testimony-avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-gold);
+            overflow: hidden;
+            flex-shrink: 0;
+            background: var(--bg-dark-violet);
+        }
+        .testimony-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+        }
+        .testimony-author {
+            font-family: var(--font-serif);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--bg-dark-violet);
+            margin-bottom: 4px;
+        }
+        .testimony-badge {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+        .testimony-qa-block {
+            margin-bottom: 20px;
+        }
+        .testimony-qa-block:last-child {
+            margin-bottom: 0;
+        }
+        .testimony-question {
+            font-family: var(--font-serif);
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--bg-dark-violet);
+            margin-bottom: 8px;
+            line-height: 1.45;
+        }
+        .testimony-answer p {
+            font-size: 0.92rem;
+            color: var(--text-dark);
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+        .testimony-answer p:last-child {
+            margin-bottom: 0;
+        }
 
         .info-modal {
             position: fixed;
@@ -390,7 +474,7 @@
         }
 
         @media (max-width: 992px) {
-            .about-grid, .contact-container { grid-template-columns: 1fr; }
+            .about-grid, .contact-container, .testimonies-grid { grid-template-columns: 1fr; }
             .hero-title { font-size: 2.5rem; }
             nav { display: none; }
         }
@@ -414,6 +498,7 @@
                 <li><a href="#performance">Board Performance</a></li>
                 <li><a href="#careers">Career Opportunities</a></li>
                 <li><a href="#hall-of-fame">Hall of Fame</a></li>
+                <li><a href="#testimonies">Testimonies</a></li>
                 <li><a href="#assessment">Career Quiz</a></li>
                 <li><a href="#activities">Activities & Events</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -638,6 +723,92 @@
                 <div class="hof-name">Dr. Richelle Verdeprado-Mangga, RSW, MSSW</div>
                 <div class="hof-rank">TOP 2 NATIONAL PLACER (86.40%)</div>
                 <div class="click-hint" style="justify-content: center; color: var(--bg-dark-violet);">Click for Profile <i class="fa-solid fa-circle-info"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIES SECTION -->
+    <section class="section" id="testimonies" style="background-color: #f0ebf8; border-top: 1px solid var(--border-dark); border-bottom: 1px solid var(--border-dark);">
+        <div class="section-header">
+            <div class="section-subtitle">Voices of Excellence</div>
+            <h2 class="section-title">Topnotchers' Testimonies</h2>
+        </div>
+
+        <div class="testimonies-grid">
+            <!-- JULIAN MAE G. BICO TESTIMONY -->
+            <div class="testimony-card">
+                <i class="fa-solid fa-quote-right testimony-quote-mark"></i>
+                <div class="testimony-header">
+                    <div class="testimony-avatar">
+                        <img src="bico.jpg" alt="Julian Mae G. Bico, RSW">
+                    </div>
+                    <div>
+                        <div class="testimony-author">Julian Mae G. Bico, RSW</div>
+                        <div class="testimony-badge">Top 7 National Placer (92.00%)</div>
+                    </div>
+                </div>
+
+                <div class="testimony-qa-block">
+                    <h4 class="testimony-question">1. How has the UNO-R Social Work Program helped you become one of the topnotchers in the SWLE?</h4>
+                    <div class="testimony-answer">
+                        <p>The UNO-R Social Work Program did not just provide quality social work education; it formed me as a person. It instilled in us essential Filipino values that helped us to truly understand the people we serve.</p>
+                        <p>We were taught theories inside the classroom and equipped with hands-on experience in various fields of social work — from child welfare to medical social work and community organizing. That integration of learning and actual fieldwork helped me to truly understand the heart of the profession. UNO-R taught me that social work is not just about what you know, but who you are for others. That holistic formation is what helped me become a topnotcher.</p>
+                    </div>
+                </div>
+
+                <div class="testimony-qa-block">
+                    <h4 class="testimony-question">2. How competent is the Social Work Program in UNO-R?</h4>
+                    <div class="testimony-answer">
+                        <p>UNO-R Social Work Program is PAASCU Level II accredited and has continuously produced topnotchers for three consecutive years. This year, the program produced a 100% passing rate for first-time SWLE takers. Grounded in <em>Caritas et Scientia</em> and Augustinian Recollect core values, the UNO-R Social Work Program combines academic excellence with values education, instilling empathy and understanding of the worth and dignity of every human being — the core philosophy of the social work profession. Seasoned faculties serve as our pillars with competent backgrounds in various fields.</p>
+                    </div>
+                </div>
+
+                <div class="testimony-qa-block">
+                    <h4 class="testimony-question">3. Why did you choose the Social Work Program?</h4>
+                    <div class="testimony-answer">
+                        <p>I chose social work because I want to be of service to others. I want to help the disadvantaged and vulnerable to live the dignified life that they deserve.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JOBETH ADARA C. ESCANDER TESTIMONY -->
+            <div class="testimony-card">
+                <i class="fa-solid fa-quote-right testimony-quote-mark"></i>
+                <div class="testimony-header">
+                    <div class="testimony-avatar">
+                        <img src="escander.jpg" alt="Jobeth Adara C. Escander, RSW">
+                    </div>
+                    <div>
+                        <div class="testimony-author">Jobeth Adara C. Escander, RSW</div>
+                        <div class="testimony-badge">Top 8 National Placer (91.80%)</div>
+                    </div>
+                </div>
+
+                <div class="testimony-qa-block">
+                    <h4 class="testimony-question">1. How has the UNO-R Social Work Program helped you become one of the topnotchers in the SWLE?</h4>
+                    <div class="testimony-answer">
+                        <p>Passing and topping the Social Work Licensure Examination (SWLE) is my proudest achievement, where all my hard work truly paid off. However, I did not accomplish this alone. The UNO-R Social Work Program played an important role in shaping me into a Registered Social Worker and a topnotcher by instilling a solid foundation in the discipline.</p>
+                        <p>Over my four years in the program, UNO-R provided a rich environment for me to learn deeply and grow both personally and professionally. Beyond academic excellence, the program contributed profoundly to my journey by instilling lessons that no textbook could ever convey: cultivating a genuine heart for serving others.</p>
+                    </div>
+                </div>
+
+                <div class="testimony-qa-block">
+                    <h4 class="testimony-question">2. How competent is the Social Work Program in UNO-R?</h4>
+                    <div class="testimony-answer">
+                        <p>To simply say the program is "competent" is an understatement. The quality of the UNO-R Social Work Program is clearly reflected in its distinguished faculty, dynamic activities, seamless integration of theory into actual practice, and consistently outstanding licensure examination results.</p>
+                        <p>Beyond academic achievements, the true test of the program's excellence lies in its graduates. UNO-R Social Work alumni consistently excel across different fields, whether in the academe, medical settings, residential care facilities (for children and youth), local government units, family courts, or other specialized fields, making significant and meaningful contributions to society.</p>
+                    </div>
+                </div>
+
+                <div class="testimony-qa-block">
+                    <h4 class="testimony-question">3. Why did you choose the Social Work Program?</h4>
+                    <div class="testimony-answer">
+                        <p>For me, Social Work is more of a calling than a simple career choice. I firmly believe I have been called to serve others and, through this devotion, give glory to God.</p>
+                        <p>My inspiration to enter this noble profession transpired from my childhood experience as a beneficiary of a non-government organization dedicated to helping children and their families grow and develop in all aspects of life.</p>
+                        <p>Experiencing that impact firsthand showed me the power of compassionate intervention. Furthermore, growing up with parents who serve in the Christian ministry as pastors instilled in me a deep commitment to prioritizing the welfare of others.</p>
+                        <p>Guided by my personal background and my parents' faith-driven example, I was motivated to take a leap of faith, take the risk, and wholeheartedly pursue this calling.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
